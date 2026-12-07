@@ -47,6 +47,8 @@ ELSE
          DISPLAY user_name, your fare without discount is user_fare
          
    ENDIF
+   
 ENDIF
+
 END
 
