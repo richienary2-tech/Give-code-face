@@ -11,7 +11,7 @@ In the top-right corner of the IDE, click the triangular button to open the term
 
 
 **A test table with five inputs and the output from the app side by side
-|Test case|user name|student | distance| Peak time| Expected Output                       |     Web App output                      |
+|Test case|user name|student | distance| Peak time|    Expected Output                    |     Web App output                      |
 
 | 1       | Nana    | yes    |   10    |  yes     |Nana  your fare with discount: 14.925  |Nana your fare with discount: 14.925     |
 
