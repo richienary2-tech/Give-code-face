@@ -46,8 +46,7 @@ In the top-right corner of the IDE, click the triangular button to open the term
 3. **No, since both scenarios, thus the app and Python terminal, produced the same results when I tested with the same inputs. The results showed that the app was following the calculations in my Python program.
 
  
-3.** What did the AI add that you didn't ask for? Was any of it wrong or unnecessary?
-The AI did not add anything I did not ask for since I prompted it to build strictly on my code and not add anything to it. All the features it produced were important since they performed only what the backend needed.
+3.** The AI did not add anything I did not ask for since I prompted it to build strictly on my code and not add anything to it. All the features it produced were important since they performed only what the backend needed.
 
 **This app can be used by anyone who boards public transport, mates, and public transport drivers, including Bolt and taxi drivers, to help them estimate the fare to charge passengers and help passengers bid for a discount when needed. I will consider changing the part where the users have to enter if it is peak time and also try to make distance determination automatic since not every user did know the distance of their journey and also include final destinations.
 
