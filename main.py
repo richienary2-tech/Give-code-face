@@ -24,7 +24,7 @@ else:
         Discount_percent = 0.5
         Discount_amount = Transport_fare * (Discount_percent / 100) 
         User_fare = Transport_fare - Discount_amount
-        print(user_name," your fare with discount:", User_fare)
+        print(user_name," your fare with discount: GH₵", User_fare)
 
     # calculates for transport cost if it is not peak time but the user is a student and adds discount
     elif student =="yes" and peak_time == "no": 
@@ -32,11 +32,11 @@ else:
         Transport_fare = distance * 2.5
         Discount_amount = Transport_fare * (Discount_percent / 100) 
         User_fare = Transport_fare - Discount_amount
-        print(user_name," your fare with discount:", User_fare)
+        print(user_name," your fare with discount: GH₵", User_fare)
     #calculates for transport cost  if it is not peak time and the user is not a student
     elif student == "no" and peak_time == "yes":
         User_fare = distance * 3.5
-        print(user_name," your fare with discount:", User_fare)
+        print(user_name," your fare with discount: GH₵", User_fare)
     else:
         User_fare = distance * 4.5
-        print(user_name," your fare with no discount:", User_fare)
+        print(user_name," your fare with no discount: GH₵", User_fare)
