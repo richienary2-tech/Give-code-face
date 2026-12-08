@@ -10,14 +10,14 @@ In the top-right corner of the IDE, click the triangular button to open the term
 **Link to live app: https://fareway-smart-calculator.lovable.app/
 
 
-**A test table with five inputs and the output from the app side by side
+**A test table with inputs and the output from the app side by side
 |Test case|user name|student | distance| Peak time|    Expected Output                    |     Web App output                      |
 
 | 1       | Nana    | yes    |   10    |  yes     |Nana  your fare with discount: 14.925  |Nana your fare with discount: 14.925     |
 
 | 2       | Jonah   | yes    |   10    |  no      |Jonah  your fare with discount: 24.875 |Jonah  your fare with discount: 24.875   |
 
-| 3       | Baabah  | no     |   10    |  yes     |Baabah your fare with discount: 35.0   |Baabah your fare with no discount: 35.0  |
+| 3       | Baabah  | no     |   10    |  yes     |Baabah your fare with discount: 34.825   |Baabah your fare with no discount: 34.825  |
 
 | 4       | Nii     | no     |   10    |  no      |Nii  your fare with no discount: 45.0  |Nii  your fare with no discount: 45.0    |
 
@@ -31,7 +31,7 @@ In the top-right corner of the IDE, click the triangular button to open the term
 
 |Jonah,  your fare with discount: 24.875   |
 
-|Baabah, your fare with no discount: 35.0  |
+|Baabah, your fare with no discount: 34.825|
 
 |Nii,  your fare with no discount: 45.0    |
 
@@ -41,7 +41,9 @@ In the top-right corner of the IDE, click the triangular button to open the term
 
 ##Reflection Questions
 1. **The parts of my code I can still recognise are the error messages that show when a user inputs an invalid value, the four user input fields and the exact fare calculation rates including the discount formula. The part that disappeared is my if, elseif, and else logic, since the frontend hides it behind the calculate button.
-2. **No, since both scenarios, thus the app and Python terminal, produced the same results when I tested with the same inputs. The results showed that the app was following the calculations in my Python program.
+2. 
+   
+3. **No, since both scenarios, thus the app and Python terminal, produced the same results when I tested with the same inputs. The results showed that the app was following the calculations in my Python program.
 
  
 3.** What did the AI add that you didn't ask for? Was any of it wrong or unnecessary?
