@@ -12,21 +12,22 @@ INPUT peak_time
 
 IF distance <=0 THEN
 
-   DISPLAY distance can not be zero or negative
+     DISPLAY distance can not be zero or negative
    
 ELSE IF student is empty or peak_time is empty or user_name is empty THEN
 
-   DISPLAY please enter all required information 
+     DISPLAY please enter all required information 
    
 ELSE IF student is NOT yes AND student is NOT no THEN
 
-   DISPLAY please enter yes or no for student
+    DISPLAY please enter yes or no for student
    
 ELSE IF peak_time is NOT yes AND peak_time is NOT no THEN
 
-   DISPLAY please enter yes or no for the peak time
+    DISPLAY please enter yes or no for the peak time
    
 ELSE
+
     DISPLAY Thank you for providing the right information. Calculating your fare...
     
     IF peak_time is yes AND student is yes THEN
