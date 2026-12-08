@@ -12,19 +12,31 @@ In the top-right corner of the IDE, click the triangular button to open the term
 
 **A test table with five inputs and the output from the app side by side
 |Test case|user name|student | distance| Peak time| Expected Output                       |     Web App output                      |
+
 | 1       | Nana    | yes    |   10    |  yes     |Nana  your fare with discount: 14.925  |Nana your fare with discount: 14.925     |
+
 | 2       | Jonah   | yes    |   10    |  no      |Jonah  your fare with discount: 24.875 |Jonah  your fare with discount: 24.875   |
+
 | 3       | Baabah  | no     |   10    |  yes     |Baabah your fare with discount: 35.0   |Baabah your fare with no discount: 35.0  |
+
 | 4       | Nii     | no     |   10    |  no      |Nii  your fare with no discount: 45.0  |Nii  your fare with no discount: 45.0    |
+
 | 5       |Korede   | yes    |   0     |  yes     |Distance can not be zero or negative   |Distance can not be zero or negative     |
+
 | 6       |Caleb    | Null   |   5     |  no      |student can not be empty               |please enter all the required information|
 
 |       Python terminal                    |
+
 |Nana, your fare with discount: 14.925     |
+
 |Jonah,  your fare with discount: 24.875   |
+
 |Baabah, your fare with no discount: 35.0  |
+
 |Nii,  your fare with no discount: 45.0    |
+
 |Distance can not be zero or negative      |
+
 | Please enter all the required information|
 
 ##Reflection Questions
