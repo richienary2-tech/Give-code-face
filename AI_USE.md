@@ -1,5 +1,6 @@
 The platform I used for the frontend was Lovable AI
-Link to my Lovable platform: https://lovable.dev/projects/7916e468-a3df-4b17-b79c-5f350ff13b07
+Link to my Lovable platform: https://fareway-smart-calculator.lovable.app
+
 My first prompt to it was: 
 
 " Here is my Python program. Build a simple, mobile-friendly web page that does 
