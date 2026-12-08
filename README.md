@@ -1,7 +1,7 @@
 # Give-code-face
 **Name: Richmond Adoteye Kpakpo
 **Cohort A
-**Brief chosen: Trotro fare estimator: Takes distance in km and whether it is peak time, applies a student
+**Brief chosen: Trotro fare estimator: Takes distance in km and checks whether it is peak time, applies a student
 discount, and prints the fare.
 
 **How to run main.py:
