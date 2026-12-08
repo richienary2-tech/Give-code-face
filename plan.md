@@ -48,7 +48,7 @@ ELSE
         CALCULATE user_fare by subtracting discount_amount from transport_fare
         DISPLAY user_name, your fare with discount is user_fare
      ELSE 
-         CALCULATE transport_fare using 1.5 per kilometer
+         CALCULATE transport_fare using 4.5 per kilometer
          DISPLAY user_name, your fare without discount is user_fare
          
    ENDIF
