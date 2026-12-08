@@ -1,15 +1,18 @@
 # Give-code-face
+##student details
 **Name: Richmond Adoteye Kpakpo
-**Cohort A
+**Cohort D
+##problem brief
 **Brief chosen: Trotro fare estimator: Takes distance in km and checks whether it is peak time, applies a student
 discount, and prints the fare.
 
-**How to run main.py:
+##How to run main.py:
 In the top-right corner of the IDE, click the triangular button to open the terminal and see the expected output. Also, on the IDE menu bar, click View, then click Run to run the program, or you can run python main.py in the terminal of the IDE, which can be accessed through the View command on the menu of the tab
 
+##link to live app
 **Link to live app: https://fareway-smart-calculator.lovable.app/
 
-
+## Table showing test results
 **A test table with inputs and the output from the app side by side
 |Test case|user name|student | distance| Peak time|    Expected Output                    |     Web App output                      |
 
