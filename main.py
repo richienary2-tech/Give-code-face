@@ -6,7 +6,7 @@ peak_time = input("Is it peak time? (yes/no): ")
 
 
 # verification of user inputs
-if  distance <= 0:
+if  distance <= 0 :
     print("Distance can not be  zero or negative")
 elif student == ""  or peak_time == "" or user_name == "":
     print("please enter all the required information")
@@ -24,10 +24,10 @@ else:
         Discount_percent = 0.5
         Discount_amount = Transport_fare * (Discount_percent / 100) 
         User_fare = Transport_fare - Discount_amount
-        print(user_name," yourfare with discount:", User_fare)
+        print(user_name," your fare with discount:", User_fare)
 
     # calculates for transport cost if it is not peak time but the user is a student and adds discount
-    elif student =="yes" and peak_time == "no":
+    elif student =="yes" and peak_time == "no": 
         Discount_percent = 0.5
         Transport_fare = distance * 2.5
         Discount_amount = Transport_fare * (Discount_percent / 100) 
@@ -36,7 +36,7 @@ else:
     #calculates for transport cost  if it is not peak time and the user is not a student
     elif student == "no" and peak_time == "yes":
         User_fare = distance * 3.5
-        print(user_name," your fare with no discount:", User_fare)
+        print(user_name," your fare with discount:", User_fare)
     else:
         User_fare = distance * 4.5
-        print(user_name," yourfare with no discount:", User_fare)
+        print(user_name," your fare with no discount:", User_fare)
